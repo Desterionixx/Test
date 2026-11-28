@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Web Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <h1>Welcome to My Website</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This is a standard <strong>HTML5 document</strong> showing how text, links, lists, and forms work together.</p>
+      <p>Learn more at the <a href="https://mozilla.org" target="_blank">MDN Web Docs</a>.</p>
+    </section>
+
+    <section id="features">
+      <h2>Common HTML Elements</h2>
+      <ul>
+        <li><strong>Headings:</strong> Use <code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code> for titles.</li>
+        <li><strong>Paragraphs:</strong> Use <code>&lt;p&gt;</code> for blocks of text.</li>
+        <li><strong>Lists:</strong> Use <code>&lt;ul&gt;</code> for bulleted lists and <code>&lt;ol&gt;</code> for numbered lists.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <form action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" placeholder="Write something..."></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 My Website. Built with HTML.</p>
+  </footer>
+
+</body>
+</html>
